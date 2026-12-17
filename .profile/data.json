@@ -1,15 +1,10 @@
 {
- "key": "8b6493f4",
+ "key": "699f8f5d",
  "stars": 0,
- "contributions": 16,
- "repos": 6,
+ "contributions": 4,
+ "repos": 1,
  "followers": 0,
- "languages": [
-  [
-   "JavaScript",
-   16371
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -107,7 +102,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 17,
     "today": true
    },
@@ -125,51 +120,6 @@
    "name": "mrbasicolo",
    "url": "https://github.com/mrbasicolo/mrbasicolo",
    "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "sylolauncher",
-   "url": "https://github.com/mrbasicolo/sylolauncher",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "fantatestprof",
-   "url": "https://github.com/mrbasicolo/fantatestprof",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "starfalldll",
-   "url": "https://github.com/mrbasicolo/starfalldll",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "gallipolirpbot",
-   "url": "https://github.com/mrbasicolo/gallipolirpbot",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "primooo",
-   "url": "https://github.com/mrbasicolo/primooo",
-   "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
